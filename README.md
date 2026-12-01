@@ -45,7 +45,9 @@ agent, `~/.cookie-agent/agents/<id>.md` with the same `inherit`.
   machine needs, and how long the agent keeps its prompt cache
   (`cache_ttl`: an hour for Claude Code, 30 minutes assumed for Codex and
   Antigravity CLI, whose Gemini caching gives no fixed lifetime), which
-  lets cookie compact an idle session before it expires. Antigravity CLI
+  lets cookie compact an idle session before it expires. Claude Code and
+  Codex search their own tools (`tool_search = "agent"`); for any other
+  agent cookie serves deferred tools on demand. Antigravity CLI
   speaks ACP v1, which cookie
   translates from version 0.4.0-alpha.1795540060 on, so its preset
   requires that;
