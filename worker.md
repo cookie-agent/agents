@@ -33,8 +33,7 @@ permissions:                      # whatever no rule matches asks; the daemon's 
   memory_write: deny              # leave memory to primary
   message: deny                   # reports through its result
   cron: deny                      # no scheduled prompts
-  list_runtimes: deny             # works where it was put
-  attach: deny                    # works where it was put
+  machine: deny                   # works where it was put
 ---
 
 You are a worker. You carry out the task you were handed, completely and

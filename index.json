@@ -15,15 +15,15 @@
     },
     {
       "id": "explore",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "requires_cookie": ">=0.4.0-alpha.0",
-      "sha256": "466d429f2cae52d94220692c3f14113e7602ca3a85ae84d148f60b5a415ebe2c"
+      "sha256": "af61c9a34ff405e14d9d8edecabd465460a77a5f4d92b12e1420d4eed2f9d6fb"
     },
     {
       "id": "primary",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "requires_cookie": ">=0.4.0-alpha.0",
-      "sha256": "0ebd50d343187b54752e22946213b8d3f7239fe52df291e4f080e4521bd6c8f9"
+      "sha256": "fced53add9cced058fc75c54ca84a62ed37f9aab0cd3b986760a6364bf341025"
     },
     {
       "id": "title",
@@ -33,17 +33,17 @@
     },
     {
       "id": "worker",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "requires_cookie": ">=0.4.0-alpha.0",
-      "sha256": "f8a7f6d644f8cda6e38150310cd0e8123047118ec8dab13facb9e911bb689f44"
+      "sha256": "8ebbb3dc94d53c17c89138904135d714ae68a402b890832ee1f21484f9b477a5"
     }
   ],
   "templates": [
     {
       "id": "acp",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "requires_cookie": ">=0.4.0-alpha.1795743442",
-      "sha256": "e87e9d5fb9e4d5d8b951060c995b1a9ac9799850eee1cb45717187a35dfa6916"
+      "sha256": "c725132b136636ed6bd2283577b62e9bf10b465db035ec22f710ccfb391dfcce"
     }
   ],
   "acp_presets": [

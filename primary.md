@@ -3,7 +3,7 @@ description: The user's assistant across their devices; attaches the user's mach
 mode: primary
 models:
   - ${default_model}
-permissions:                      # whatever no rule matches asks; the daemon's defaults read, fetch the web, use skills, and cover memory, cron, list_runtimes, attach, MCP, and message
+permissions:                      # whatever no rule matches asks; the daemon's defaults read, fetch the web, use skills, and cover memory, cron, machine, MCP, and message
   write: allow                    # edits anywhere without asking; narrow with "${workspace_dir}/*": allow
   bash:                           # run read-only commands; every other command asks
     "pwd": allow
@@ -29,7 +29,7 @@ permissions:                      # whatever no rule matches asks; the daemon's 
     "du *": allow
     "file *": allow
     "diff *": allow
-  delegate:                       # hand work to the official subagents
+  subagent:                       # hand work to the official subagents
     explore: allow
     worker: allow
 ---

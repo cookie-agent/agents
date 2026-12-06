@@ -2,7 +2,7 @@
 description: An ACP agent driven by cookie; its harness keeps its own model, tools, and login.
 mode: all
 acp: {}                           # an ACP agent; it runs the declaration of its own ID
-permissions:                      # whatever no rule matches asks; the daemon's defaults read, fetch the web, use skills, and cover memory, cron, list_runtimes, attach, MCP, and message
+permissions:                      # whatever no rule matches asks; the daemon's defaults read, fetch the web, use skills, and cover memory, cron, machine, MCP, and message
   write:                          # edits in the session's workspace without asking; elsewhere asks
     "${workspace_dir}/*": allow
   bash:                           # run read-only commands; every other command asks
@@ -29,7 +29,7 @@ permissions:                      # whatever no rule matches asks; the daemon's 
     "du *": allow
     "file *": allow
     "diff *": allow
-  delegate:                       # hand work to the official subagents, when models are connected
+  subagent:                       # hand work to the official subagents, when models are connected
     explore: allow
     worker: allow
     "${agent_id}": allow          # and to another session of this same agent
