@@ -3,9 +3,9 @@
   "agents": [
     {
       "id": "approval",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "requires_cookie": ">=0.4.0-alpha.0",
-      "sha256": "7ec4eba0a158d7a1696c14f7d2f2ce8fde4ceb4a44300fccba6ac324e8b29478"
+      "sha256": "91a4f23d225bebefa315f646af6eed22537be0ca611e9df74102999ec22de57a"
     },
     {
       "id": "compaction",

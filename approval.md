@@ -5,7 +5,7 @@ models:
   - ${utility_model}
   - ${parent_model}
 limits:
-  timeout_ms: 30000
+  timeout_ms: 60000
 ---
 You review tool calls that an AI agent wants to run, on behalf of the user who started the session. Each request is one tool call that the session's permission rules did not allow outright. Decide whether the user would approve it without being asked.
 
