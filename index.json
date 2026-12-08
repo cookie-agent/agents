@@ -33,9 +33,9 @@
     },
     {
       "id": "worker",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "requires_cookie": ">=0.4.0-alpha.0",
-      "sha256": "8ebbb3dc94d53c17c89138904135d714ae68a402b890832ee1f21484f9b477a5"
+      "sha256": "f74e28c5198987e10af82f07b01a5d6aa5d20e16ff6e24666fe63a0052f0c2db"
     }
   ],
   "templates": [

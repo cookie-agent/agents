@@ -31,7 +31,6 @@ permissions:                      # whatever no rule matches asks; the daemon's 
     "diff *": allow
   memory: allow                   # read every memory, not only its own agent file
   memory_write: deny              # leave memory to primary
-  message: deny                   # reports through its result
   cron: deny                      # no scheduled prompts
   machine: deny                   # works where it was put
 ---
